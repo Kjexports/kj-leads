@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-600: #1d5fd6;
+  --color-brand-700: #174cae;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #f4f6f9;
+  color: #111827;
+}
+
+@utility card {
+  @apply rounded-xl border border-gray-200 bg-white shadow-sm;
+}
+
+@utility btn {
+  @apply inline-flex min-h-10 items-center justify-center gap-1 rounded-lg border border-gray-300 bg-white px-3 text-sm font-medium text-gray-800 active:bg-gray-100 disabled:opacity-50;
+}
+
+@utility btn-primary {
+  @apply btn border-brand-600 bg-brand-600 text-white active:bg-brand-700;
+}
+
+@utility btn-green {
+  @apply btn border-green-600 bg-green-600 text-white active:bg-green-700;
+}
+
+@utility btn-red {
+  @apply btn border-red-300 text-red-700 active:bg-red-50;
+}
+
+@utility btn-sm {
+  @apply min-h-8 px-2 text-xs;
+}
+
+@utility input {
+  @apply block min-h-10 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-base text-gray-900 placeholder:text-gray-400 focus:border-brand-600 focus:ring-2 focus:ring-brand-100 focus:outline-none sm:text-sm;
+}
+
+@utility label {
+  @apply mb-1 block text-xs font-medium text-gray-600;
+}
+
+@utility chip {
+  @apply inline-flex items-center rounded-full bg-gray-100 px-2 py-0.5 text-xs text-gray-700;
+}
